@@ -1,0 +1,76 @@
+{% load static %}
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+
+    <title>paginas de recetas paul</title>
+    <link rel="stylesheet" href="{% static 'styles.css' %}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <div class="portada">
+   <div class="opaco">
+
+    ><h1>El Recetario De Gonzalez</h1>
+
+    <div class="texto_portada">
+<p>La cocina es una tradición que se hereda y una herramienta fundamental para nuestro bienestar diario. Tener un recetario a mano no solo facilita la organización en el hogar, sino que nos permite explorar nuevos sabores, optimizar nuestro tiempo y garantizar que cada plato que llega a la mesa sea una experiencia memorable.
+</p>
+
+<div class="enlace1">
+
+     <a href="{% url 'enlace' %}" class="cuadro">
+     <h3>Recetas  Premium</h3>
+  
+    </a>    
+    
+    <a href="{% url 'enlace1' %}" class="cuadro">
+    <h3> Recetas Estandar</h3>
+    
+    </a>
+     
+    <a href="{% url 'login_directo' %}" class="cuadro"> 
+    <h3>Inicio de Sesion</h3>
+
+
+    </a>
+
+    </div>
+
+
+  </div>
+
+   </div>
+
+
+<div>
+
+
+
+
+
+</div>
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

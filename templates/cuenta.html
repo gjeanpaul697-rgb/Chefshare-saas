@@ -1,0 +1,44 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Crear Cuenta</title>
+    <link rel="stylesheet" href="{% static 'styles_cuenta.css' %}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="portada_cuenta">
+    <div class="opaco1">
+        <form action="{% url 'cuenta' %}" method="POST" class="secion" id="login"> 
+            {% csrf_token %}
+
+            <h2>Registrate en tu Recetaria de Preferencia</h2>
+
+            {% if error %}
+                <p style="color: #ff4d4d; font-size: 14px; text-align: center; font-weight: bold;">
+                    {{ error }}
+                </p>
+            {% endif %}
+
+            <div class="botones">
+                <h4>Correo Electrónico</h4>
+                <input type="email" placeholder="correo Electronico" name="email" required>
+                
+                <h4>Contraseña</h4>
+                <input type="password" placeholder="contraseña" name="password" required>
+
+                <input type="submit" class="boton_enviar" value="Registrarse">
+            </div>
+        </form>
+    </div>
+</div>
+
+</body>
+
+
+
+</html>

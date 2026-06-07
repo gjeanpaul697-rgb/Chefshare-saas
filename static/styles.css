@@ -1,0 +1,94 @@
+body{
+background-color:rgba(128, 128, 128, 0.53);
+    margin: 0;
+}
+
+
+.portada{
+width: 100%;
+margin: 0%;
+height: 100vh; 
+background-image: url(https://unsplash.com/photos/Uet-BKSTMIg/download?force=true);
+background-size: cover;
+background-position: center ;
+
+image-rendering: crisp-edges;
+display: block;
+}
+
+
+.opaco{
+
+width: 100%;
+height: 100%;
+background-color: #0007;
+}
+
+h1{
+padding: 10px 35px 10px 35px;
+color: whitesmoke;
+margin: 0%;
+font-family: 'Quicksand', sans-serif;
+font-size: 47px;
+box-shadow: 0 20px 20px #0007;
+font-weight:700;
+}
+
+h3{
+
+font-family: 'Quicksand', sans-serif;
+font-weight: 500;
+
+}
+
+
+.texto_portada{
+max-width: 800px;
+margin: 0%;
+padding: 20px 25px;
+color: rgba(255, 255, 255, 0.644);
+font-family: 'Quicksand', sans-serif;
+font-weight: 700;
+
+}
+
+.boton{
+
+    border-radius: 10px;
+
+}
+.enlace1{
+
+display: flex;
+justify-content: flex-start;
+gap: 70px;
+margin-top: 40px;
+padding: 80px 50px;
+
+}
+
+.cuadro{
+background-color: rgba(255, 255, 255, 0.1);
+border: 3px solid white;
+border-radius: 20px;
+border-color: gray;
+color: black;
+font-family: 'Quicksand', sans-serif;
+color: wheat;
+flex-wrap: wrap;
+padding: 15px;
+box-shadow: 10px 10px 10px 10px  #0007;
+text-decoration: none;
+transition: 0.3s;
+-webkit-backdrop-filter: blur(12px);
+backdrop-filter: blur(12px);
+font-weight: 500;
+}
+
+.cuadro:hover{
+
+background-color: transparent;
+transform: scale(1.5);
+color: darkorange;
+
+}

@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Activar Premium</title>
+    <link rel="stylesheet" href="{% static 'styles_enlace.css' %}">
+</head>
+<body>
+
+
+<div class="fondo2">
+
+<div style="margin: 20px 0 10px 20px;">
+        <a href="{% url 'home' %}" 
+           onmouseover="this.style.opacity='0.7'; this.style.transform='translateX(-3px)';" 
+           onmouseout="this.style.opacity='1'; this.style.transform='translateX(0)';" 
+           style="text-decoration: none; color: #1D6F42; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; font-size: 16px; transition: all 0.2s ease;">
+            <span style="font-size: 22px;">←</span> Volver al Inicio
+        </a>
+    </div>
+
+
+
+    <section class="premium-container">
+        <h2>👑 Activar Cuenta Premium</h2>
+        <p>Realiza tu Pago Móvil y registra los últimos 4 dígitos de la referencia para obtener el acceso.</p>
+
+        <div class="datos-pago-movil">
+            <h3>Datos de Pago Móvil</h3>
+            <p><strong>Banco:</strong> Banesco (0134)</p>
+            <p><strong>Teléfono:</strong> 0412-1934357</p>
+            <p><strong>Cédula:</strong> V-12.345.678</p>
+        </div>
+
+        <form id="form-premium" class="formulario-premium" method="POST" action="{% url 'enlace' %}">
+            {% csrf_token %}
+            <div class="grupo-input">
+                <label for="referencia">Últimos 4 dígitos de la referencia:</label>
+                <input type="text" id="referencia" name="codigo" placeholder="Ej: 4829" required maxlength="4" minlength="4" pattern="[0-9]{4}">
+            </div>
+
+            <button type="submit" class="btn-confirmar">
+                <span class="icono-check">✓</span> Confirmar Pago Móvil
+            </button>
+        </form>
+
+        <p id="mensaje-exito" class="oculto">✅ Registro generado con éxito. Obteniendo Premium...</p>
+    </section>
+</div>
+</body>
+</html>

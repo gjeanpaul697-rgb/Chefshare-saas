@@ -1,0 +1,101 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{% static 'styles_enlace1.css' %}">
+    <title>recetas</title>
+</head>
+<body>
+
+<div class="fondo1">
+
+    <div style="padding: 20px 0 10px 20px;">
+        <a href="/" class="btn-volver">
+            <span>←</span> Volver a Recetas Básicas
+        </a>
+    </div>
+
+    <h1>Recetas Basicas</h1>
+
+    <div class="receta-contenedor">
+        <button class="cuadro1 rece_btn">
+            <h2 style="margin: 0;">Arroz con pollo</h2>
+        </button>
+        <div class="receta_info">
+            <div class="info-contenido">
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 lb de pollo en trozos</li>
+                    <li>2 tazas de arroz</li>
+                    <li>1 pimiento rojo</li>
+                    <li>1 pimiento rojo</li>
+                    <li>Ajo, cebolla y sal al gusto</li>
+                </ul>
+            </div>
+            <img src="https://app.nutrium.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUzNjk3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--3234f7082cf932758dead94bd9d3ed04fae1bd85/arroz-con-pollito.jpg" alt="Arroz con pollo" class="receta-img">
+        </div>
+    </div>
+
+    <div class="receta-contenedor">
+        <button class="cuadro1 rece_btn">
+            <h2 style="margin: 0;">Pollo al horno</h2>
+        </button>
+        <div class="receta_info">
+            <div class="info-contenido">
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 pollo entero</li>
+                    <li>4 papas grandes</li>
+                    <li>Romero y tomillo</li>
+                    <li>Aceite de oliva, sal y pimienta</li>
+                </ul>
+            </div>
+            <img src="https://img-global.cpcdn.com/recipes/95d00f8d92eebbcd/200x200cq80/pollo-al-horno-con-papas-foto-principal.jpg" alt="Pollo al horno" class="receta-img">
+        </div>
+    </div>
+
+    <div class="receta-contenedor">
+        <button class="cuadro1 rece_btn">
+            <h2 style="margin: 0;">Pabellón Criollo</h2>
+        </button>
+        <div class="receta_info">
+            <div class="info-contenido">
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 taza de carne mechada</li>
+                    <li>1 taza de caraotas negras</li>
+                    <li>1 taza de arroz blanco</li>
+                    <li>1 plátano maduro (tajadas)</li>
+                </ul>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQthwEEcFBAm4lN0XVkWvCXkUZN8eZkaFSzOA&s" alt="Pabellón Criollo" class="receta-img">
+        </div>
+    </div>
+
+    <div class="receta-contenedor">
+        <button class="cuadro1 rece_btn">
+            <h2 style="margin: 0;">Arepa Reina Pepeada</h2>
+        </button>
+        <div class="receta_info">
+            <div class="info-contenido">
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>2 arepas de harina de maíz</li>
+                    <li>1 taza de pollo desmechado</li>
+                    <li>1 aguacate maduro</li>
+                    <li>2 cucharadas de mayonesa y sal</li>
+                </ul>
+            </div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXed6p3wPDnCklhElFc5lVZhZyKaT79aDPg&s" alt="Reina Pepeada" class="receta-img">
+        </div>
+    </div>
+
+</div>
+
+<script src="{% static 'scripst_rece1.js' %}"></script>
+</body>
+</html>

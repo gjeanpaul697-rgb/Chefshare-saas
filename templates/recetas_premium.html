@@ -1,0 +1,258 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{% static 'styles_recetas_premium.css' %}">
+    <title>RECETAS PREMIUM</title>
+</head>
+<body>
+
+    <div style="margin: 20px 0 10px 20px;">
+        <a href="{% url 'home' %}" 
+           onmouseover="this.style.opacity='0.7'; this.style.transform='translateX(-3px)';" 
+           onmouseout="this.style.opacity='1'; this.style.transform='translateX(0)';" 
+           style="text-decoration: none; color: #ffffff; font-weight: bold; display: inline-flex; align-items: center; gap: 8px; font-size: 16px; transition: all 0.2s ease; font-family: 'Poppins', sans-serif;">
+            <span style="font-size: 22px;">←</span> Volver al Inicio
+        </a>
+    </div>
+
+    <h1>Recetas Premium</h1>
+
+    <div>
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Arroz con pollo</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 450 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>1 lb de pollo en trozos</li>
+                                <li>2 tazas de arroz</li>
+                                <li>1 pimiento rojo</li>
+                                <li>Ajo, cebolla y sal al gusto</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Dorar el pollo en una olla con aceite y ajo.</li>
+                                <li>Agregar el pimiento y la cebolla finamente picados.</li>
+                                <li>Incorporar el arroz, verter el agua y sazonar al gusto.</li>
+                                <li>Cocinar a fuego medio hasta que seque, luego tapar a fuego bajo por 20 minutos.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://app.nutrium.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUzNjk3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--3234f7082cf932758dead94bd9d3ed04fae1bd85/arroz-con-pollito.jpg" alt="Arroz con pollo" class="receta-img-premium">
+            </div>
+        </div>
+
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Pollo al horno</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 380 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>1 pollo entero</li>
+                                <li>4 papas grandes</li>
+                                <li>Romero y tomillo</li>
+                                <li>Aceite de oliva, sal y pimienta</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Precalentar el horno a 200°C.</li>
+                                <li>Limpiar el pollo y sazonarlo por dentro y por fuera con las hierbas, sal y pimienta.</li>
+                                <li>Colocar las papas cortadas en rodajas en la base de la bandeja como cama.</li>
+                                <li>Hornear durante 60-70 minutos hasta que la piel esté dorada y crujiente.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://img-global.cpcdn.com/recipes/95d00f8d92eebbcd/200x200cq80/pollo-al-horno-con-papas-foto-principal.jpg" alt="Pollo al horno" class="receta-img-premium">
+            </div>
+        </div>
+
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Pabellón Criollo</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 620 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>1 taza de carne mechada</li>
+                                <li>1 taza de caraotas negras</li>
+                                <li>1 taza de arroz blanco</li>
+                                <li>1 plátano maduro (tajadas)</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Cocinar el arroz blanco tradicional en una olla pequeña.</li>
+                                <li>Guisar la carne mechada con sofrito de ajo, cebolla y pimentón.</li>
+                                <li>Calentar las caraotas negras previamente ablandadas.</li>
+                                <li>Freír las tajadas de plátano maduro hasta que estén doradas y servir todo junto.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQthwEEcFBAm4lN0XVkWvCXkUZN8eZkaFSzOA&s" alt="Pabellón Criollo" class="receta-img-premium">
+            </div>
+        </div>
+
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Arepa Reina Pepeada</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 490 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>2 arepas de harina de maíz</li>
+                                <li>1 taza de pollo desmechado</li>
+                                <li>1 aguacate maduro</li>
+                                <li>2 cucharadas de mayonesa y sal</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Asar las arepas en un budare o sartén hasta que hagan costra por ambos lados.</li>
+                                <li>En un envase, triturar el aguacate e incorporar el pollo desmechado.</li>
+                                <li>Mezclar con la mayonesa y una pizca de sal hasta hacer una pasta uniforme.</li>
+                                <li>Abrir las arepas calientes y rellenar generosamente.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEXed6p3wPDnCklhElFc5lVZhZyKaT79aDPg&s" alt="Arepa Reina Pepeada" class="receta-img-premium">
+            </div>
+        </div>
+
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Batido Fitness</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 240 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>1 taza de leche de almendras o agua</li>
+                                <li>1 cambur (plátano) maduro</li>
+                                <li>1 cucharada de avena en hojuelas</li>
+                                <li>1 cucharada de mantequilla de maní</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Cortar el cambur en rodajas (puede estar congelado para más cremosidad).</li>
+                                <li>Colocar todos los ingredientes dentro del vaso de la licuadora.</li>
+                                <li>Licuar a alta velocidad por 1 o 2 minutos hasta obtener una mezcla suave.</li>
+                                <li>Servir inmediatamente en un vaso alto bien frío.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="https://cdn0.uncomo.com/es/posts/0/0/4/6_batidos_de_proteinas_caseros_para_aumentar_masa_muscular_45400_600.webp" alt="Batido Fitness" class="receta-img-premium">
+            </div>
+        </div>
+
+        <div class="receta-bloque">
+            <button class="cuadro1 rece_btn">
+                <h2 style="margin: 0;">Ensalada de Pollo con Aguacate Fitness</h2>
+            </button>
+            
+            <div class="receta_info">
+                <div class="info-texto-bloque">
+                    <div class="calorias-box">
+                        <strong>Aporte Calórico:</strong> Aprox. 310 kcal por porción
+                    </div>
+
+                    <div class="receta-grid">
+                        <div class="seccion-receta">
+                            <h3>Ingredientes:</h3>
+                            <ul>
+                                <li>1 pechuga de pollo a la plancha</li>
+                                <li>1 aguacate mediano en cubos</li>
+                                <li>2 tazas de lechuga fresca troceada</li>
+                                <li>Limón, aceite de oliva, sal y pimienta</li>
+                            </ul>
+                        </div>
+
+                        <div class="seccion-receta">
+                            <h3>Preparación:</h3>
+                            <ol>
+                                <li>Cocinar la pechuga a la plancha bien sazonada y cortarla en tiras finas.</li>
+                                <li>Lavar y escurrir muy bien la lechuga fresca en un envase grande.</li>
+                                <li>Agregar el pollo y el aguacate picado en cubos sobre la cama de lechuga.</li>
+                                <li>Aderezar al momento con un chorrito de aceite de oliva, jugo de limón, sal y pimienta.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <img src="data:image/jpeg;base64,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" alt="Ensalada Fitness" class="receta-img-premium">
+            </div>
+        </div>
+    </div>
+
+    <div class="excel-contenedor">
+        <a href="{% url 'descargar_excel' %}" class="btn-excel">
+            📊 Descargar Reporte Excel
+        </a>
+    </div>
+
+    <script src="{% static 'scripst_rece_pre.js' %}"></script>
+
+</body>
+</html>
